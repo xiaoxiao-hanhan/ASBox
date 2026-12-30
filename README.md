@@ -13,9 +13,6 @@ TMDB：影片资料、海报与推荐，入口在设置页
 构建
 环境：Android Studio，Android SDK API 37，Python 3.13（Chaquopy 编译需要，安装时勾选 Add to PATH）。
 git clone https://github.com/xiaoxiao-hanhan/ASBox.git
-# 用 Android Studio 打开 ASBox 文件夹，同步完成后：
-# 构建（B）→ Generate App Bundles or APKs → Generate APKs
-# 或命令行：gradlew.bat assembleDebug
 APK 输出在 app/build/outputs/apk/debug/。
 发布签名：把自己的 keystore 放到 .key/app-release.jks（该文件不入库），并在 ~/.gradle/gradle.properties 里写 RELEASE_STORE_PASSWORD / RELEASE_KEY_PASSWORD，见 gradle.properties 里的注释。
 免责声明
